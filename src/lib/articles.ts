@@ -49,6 +49,7 @@ export type Article = {
   about?: string;
 };
 
+const fa3way = (name: string) => `/blog/freight-audit-three-way-match/${name}.jpg`;
 const whinv = (name: string) => `/blog/3pl-warehouse-invoice-auditing/${name}.jpg`;
 const roi = (name: string) => `/blog/measure-roi-agentic-ai-supply-chain/${name}.jpg`;
 const img = (name: string) => `/blog/tariffs-move-weekly/${name}.png`;
@@ -67,6 +68,119 @@ const medtech = (name: string) => `/blog/medtech-supply-chain-exceptions/${name}
 const launch = (name: string) => `/blog/instrument-launch-logistics/${name}.jpg`;
 
 export const articles: Article[] = [
+  {
+    slug: "freight-audit-three-way-match",
+    solutions: ["execution"],
+    title: "Five Freight Invoice Errors That a Three-Way Match Won't Catch",
+    seoTitle: "Freight Audit: Why a Three-Way Match Can Still Miss Costly Errors",
+    description:
+      "Discover how Agentra continuously audits freight invoices against agreed rates and shipment records to identify billing errors, prevent overpayments and improve cost control.",
+    dek: "Discover how Agentra continuously audits freight invoices against agreed rates and shipment records to identify billing errors, prevent overpayments and improve cost control.",
+    readMins: 6,
+    cover: {
+      src: fa3way("cover"),
+      alt: "3D illustration: a purchase order, a goods receipt and a freight invoice stand side by side, linked by green check marks, while a magnifying glass over the invoice reveals one line highlighted in red. A model delivery truck sits in front.",
+      width: 2400,
+      height: 1350,
+    },
+    body: [
+      { type: "p", text: "**The invoice matches. But is the freight bill actually correct?**" },
+      { type: "p", text: "A freight invoice arrives. The finance team checks it against the purchase order (PO) and confirms that the amounts match. The shipment has also been received. Everything looks good." },
+      { type: "p", text: "But what if the invoice includes a fuel surcharge calculated using an outdated formula? Or a waiting charge that was never authorised?" },
+      { type: "p", text: "The three-way match may confirm that the invoice agrees with the purchasing and receipt records. But has anyone checked whether every freight charge follows the agreed contract and actual shipment activity?" },
+      { type: "p", text: "That's where a **freight audit** becomes important. It looks beyond basic invoice matching to identify incorrect rates, duplicate billing and unauthorised charges before they become unnecessary costs." },
+
+      { type: "h2", text: "Five freight billing errors a three-way match can miss" },
+      { type: "figure", src: fa3way("five-errors-on-a-matched-invoice"), alt: "A freight invoice marked as matched to the PO, receipt and invoice, with red pins on five lines: wrong lane or zone rate, outdated fuel surcharge, duplicate shipment billing, unauthorised accessorial and incorrect storage tier.", width: 2400, height: 1350 },
+      { type: "h3", text: "Wrong lane or zone rates: When the route doesn't match the rate charged" },
+      { type: "p", text: "Freight rates vary depending on the origin, destination, distance and delivery zone. A carrier may apply a rate for the wrong delivery zone or use an outdated lane rate. The invoice may still match the PO if the PO itself contains that incorrect rate. Checking the charge against the applicable contract rate helps identify the discrepancy." },
+      { type: "h3", text: "Outdated fuel surcharges: When the formula no longer reflects agreed terms" },
+      { type: "p", text: "Fuel surcharges often change according to agreed fuel-price benchmarks and contractual formulas. If a carrier continues using an outdated surcharge percentage or calculation, the company may pay more than it should. Verifying the surcharge requires checking the applicable formula and fuel-price reference for the billing period." },
+      { type: "h3", text: "Duplicate shipment billing: When the same movement gets charged twice" },
+      { type: "p", text: "A carrier may accidentally submit two invoices for the same shipment. Both invoices may reference the same PO and delivery, making a basic document match insufficient if duplicate checks are not configured. Comparing shipment IDs, tracking references and invoice history helps identify duplicate billing before payment." },
+      { type: "h3", text: "Unauthorised accessorial charges: When extra services appear on the invoice without approval" },
+      { type: "p", text: "Accessorial charges cover additional services such as waiting time, loading, unloading and special handling. A carrier may add these charges even when the service was not requested, performed or authorised under the contract. Validating them requires checking shipment events, supporting records and contractual approval conditions." },
+      { type: "h3", text: "Incorrect storage tiers: When warehouse charges exceed the applicable rate" },
+      { type: "p", text: "Warehouses may charge different rates depending on storage duration, volume, pallet count or the type of goods stored. A billing error can occur when the provider applies the wrong storage tier or counts the wrong number of storage days. Checking the invoice against warehouse activity and agreed rate structures helps identify overbilling." },
+
+      { type: "h2", text: "Why traditional invoice matching isn't enough for a freight audit" },
+      { type: "p", text: "Traditional invoice automation helps finance teams process invoices by matching purchase orders (POs), goods receipts and supplier invoices. But freight billing requires additional checks to establish whether every charge is justified." },
+      { type: "p", text: "Consider what happens when a carrier adds a waiting-time charge to an invoice." },
+      {
+        type: "list",
+        items: [
+          "**Invoice matching checks:** Does the invoice match the PO? Was the shipment received?",
+          "**Freight auditing checks:** Did the truck actually wait? For how long? Does the contract permit the carrier to charge for that waiting time?",
+        ],
+      },
+      { type: "p", text: "This distinction becomes clearer when we compare the two processes:" },
+      {
+        type: "table",
+        head: ["Conventional invoice matching", "Comprehensive freight audit"],
+        rows: [
+          ["Matches invoice against PO and receipt records.", "Validates charges against carrier contracts and agreed rates."],
+          ["Checks recorded invoice amounts.", "Verifies fuel surcharge formulas and applicable rates."],
+          ["Confirms recorded goods or service receipt.", "Cross-checks shipment tracking and warehouse activity."],
+          ["Flags configured mismatches and exceptions.", "Identifies unsupported, duplicate or contractually invalid charges using available records."],
+        ],
+      },
+      { type: "p", text: "**Why does this matter?**" },
+      { type: "p", text: "Freight billing information is often spread across multiple systems:" },
+      {
+        type: "list",
+        items: [
+          "ERP: Purchase orders and financial records.",
+          "TMS: Shipment movements, routes and tracking events.",
+          "WMS/3PL: Loading, unloading and storage activity.",
+          "Contract records: Agreed rates, surcharges and billing conditions.",
+        ],
+      },
+      { type: "p", text: "A comprehensive **freight audit** needs to bring these records together to validate individual charges." },
+      { type: "p", text: "**The takeaway:** Invoice matching checks whether business documents agree. Freight auditing checks whether the charges are supported by contractual terms and actual logistics activity." },
+
+      { type: "h2", text: "How Agentra brings freight audit intelligence on top of SAP" },
+      { type: "p", text: "SAP already manages procurement and financial records. But validating freight charges also requires shipment, warehouse and contractual information. Agentra connects these data sources and adds an intelligence layer to the existing process." },
+      { type: "h3", text: "Step 1. Connect the systems that hold freight data" },
+      { type: "p", text: "Agentra connects with SAP and relevant logistics systems to bring together the information needed for freight validation." },
+      {
+        type: "list",
+        items: [
+          "**SAP:** Purchase orders, invoices and financial records.",
+          "**TMS:** Shipment details, routes and tracking events.",
+          "**WMS/3PL systems:** Loading, unloading, storage and handling records.",
+          "**Contract records:** Agreed carrier rates, fuel surcharge formulas and additional charge conditions.",
+        ],
+      },
+      { type: "p", text: "This gives Agentra access to the information needed to validate freight charges across different systems." },
+      { type: "h3", text: "Step 2. Validate every charge against contracts and actual activity" },
+      { type: "p", text: "Agentra's AI agents cross-check invoice line items against applicable contractual terms and operational records." },
+      { type: "p", text: "For example:" },
+      {
+        type: "table",
+        head: ["Invoice charge", "What Agentra checks"],
+        rows: [
+          ["Freight rate", "Actual route against the agreed lane rate."],
+          ["Fuel surcharge", "Applicable fuel-price benchmark and contract formula."],
+          ["Waiting charge", "Shipment delays, waiting duration and contractual conditions."],
+          ["Storage fee", "Warehouse activity, storage duration and applicable rate tier."],
+        ],
+      },
+      { type: "p", text: "The objective is to establish whether the provider has billed for the correct service at the correct rate." },
+      { type: "h3", text: "Step 3. Identify discrepancies before payment" },
+      { type: "p", text: "When a charge does not match the available contractual or operational evidence, Agentra flags it for investigation." },
+      { type: "p", text: "For example, if a carrier bills for 10 hours of waiting time but the available shipment records show only 4 hours, Agentra can flag the discrepancy rather than treating the entire invoice as valid." },
+      { type: "figure", src: fa3way("waiting-time-flag"), alt: "3D scene of a truck at a loading dock beside a large clock. The invoice bills 10 hours of waiting, shipment events show 4 hours, so 6 hours are flagged for review before payment.", width: 2400, height: 1350 },
+      { type: "p", text: "This helps finance and logistics teams focus on questionable charges instead of manually checking every invoice line." },
+      { type: "h3", text: "Step 4. Keep people in control of disputes and approvals" },
+      { type: "p", text: "Not every flagged charge is necessarily an error. Some discrepancies may have valid explanations or require additional evidence." },
+      { type: "p", text: "Agentra routes these exceptions to the relevant finance or logistics teams for review. Authorised employees can verify supporting records, approve disputes and decide whether a payment or correction should proceed." },
+      { type: "p", text: "**The result:** Companies can strengthen freight cost controls without replacing their existing SAP, TMS or WMS investments." },
+
+      { type: "h2", text: "Make every freight charge accountable with Agentra" },
+      { type: "p", text: "Agentra continuously checks freight invoices against agreed rates and shipment records. It helps identify billing errors, prevent overpayments and support faster dispute resolution." },
+      { type: "cta", text: "**[Explore Agentra's freight audit capabilities to gain better control over freight costs.](/contact)**" },
+    ],
+  },
   {
     slug: "3pl-warehouse-invoice-auditing",
     solutions: ["execution"],
