@@ -49,6 +49,7 @@ export type Article = {
   about?: string;
 };
 
+const faPilot = (name: string) => `/blog/freight-audit-ai-pilot/${name}.jpg`;
 const fa3way = (name: string) => `/blog/freight-audit-three-way-match/${name}.jpg`;
 const whinv = (name: string) => `/blog/3pl-warehouse-invoice-auditing/${name}.jpg`;
 const roi = (name: string) => `/blog/measure-roi-agentic-ai-supply-chain/${name}.jpg`;
@@ -68,6 +69,100 @@ const medtech = (name: string) => `/blog/medtech-supply-chain-exceptions/${name}
 const launch = (name: string) => `/blog/instrument-launch-logistics/${name}.jpg`;
 
 export const articles: Article[] = [
+  {
+    slug: "freight-audit-ai-pilot",
+    solutions: ["execution"],
+    title: "Getting a Logistics AI Pilot Past the Data Request",
+    seoTitle: "How to Start a Freight Audit AI Agent Pilot: Data, Security & ROI",
+    description:
+      "Learn how to prepare for a freight audit AI pilot with the right logistics data, security approvals and financial baselines to measure ROI.",
+    dek: "Learn how to prepare for a freight audit AI pilot with the right logistics data, security approvals and financial baselines to measure ROI.",
+    readMins: 6,
+    cover: {
+      src: faPilot("cover"),
+      alt: "3D still life on a desk: a laptop showing a pilot dashboard with a baseline line and a gauge, a stack of freight invoices with a purple padlock on top, rate-card binders and a model shipping container.",
+      width: 2400,
+      height: 1350,
+    },
+    body: [
+      { type: "p", text: "Three weeks into a logistics **AI pilot**, the team is still waiting for the invoices needed to begin the analysis." },
+      { type: "p", text: "The objective is clear: identify incorrect carrier and 3PL charges before they become recurring costs. But without invoice records, shipment data and agreed freight rates, the AI cannot validate what the company has been billed against what it should have paid." },
+      { type: "p", text: "The pilot is losing valuable time before the actual work has even started." },
+
+      { type: "h2", text: "Start with the data needed for the pilot" },
+      { type: "p", text: "Data readiness is a wider challenge in supply-chain AI adoption. According to Oliver Wyman and Prequel Ventures' [2026 Supply Chain Tech Report](https://www.oliverwyman.com/content/dam/ow/en/documents/2026/supply-chain-tech-report-2026-ow-prequel.pdf), 67% of respondents identified poor or fragmented data as an AI and generative AI challenge, while 61% cited legacy system integration. These challenges make it important to identify the required records and assess system connectivity before starting a logistics AI pilot." },
+      { type: "p", text: "Begin with one year of historical logistics records to test invoice auditing and identify potential billing discrepancies. The initial data request should include:" },
+      {
+        type: "list",
+        items: [
+          "**Carrier and 3PL invoices:** To examine past charges and identify recurring billing discrepancies.",
+          "**Current rate cards:** To compare invoiced amounts against agreed contractual rates.",
+          "**Shipment extracts:** To match billed charges with actual shipment movements and logistics activities.",
+        ],
+      },
+      { type: "p", text: "Share the available records in their existing formats, such as Excel, CSV or PDF, wherever technically suitable. The objective is to establish what data is available, not delay the pilot until every file has been standardised." },
+      { type: "p", text: "Some invoices may lack supporting shipment records or other evidence. Treat these as data gaps to investigate, not reasons to abandon the pilot. Flag charges that cannot yet be verified for further review rather than assuming they are incorrect." },
+
+      { type: "h2", text: "Address security requirements before the pilot begins" },
+      { type: "p", text: "Before sharing business data, customers need clarity on how an AI provider will access, store and protect it. Address these requirements upfront:" },
+      {
+        type: "list",
+        items: [
+          "**Restrict data access:** Use read-only permissions wherever possible, limiting access to the records required for the pilot.",
+          "**Clarify data handling:** Explain where customer data will be stored and processed, how it will be protected and who can access it.",
+          "**Involve IT early:** Arrange a review with the customer's IT and security teams to discuss integrations, access permissions and data protection requirements.",
+          "**Provide security evidence:** Share relevant certifications, such as ISO 27001 or SOC 2, where applicable, along with supporting security documentation.",
+        ],
+      },
+      { type: "p", text: "Resolving these questions early helps security teams assess the proposed arrangement and prevents avoidable approval delays from holding up the pilot." },
+
+      { type: "h2", text: "Agree on how the pilot's financial impact will be measured" },
+      { type: "p", text: "Before the pilot begins, finance and operations teams should agree on what constitutes a measurable financial benefit." },
+      { type: "p", text: "Start by establishing a baseline using historical carrier and 3PL expenditure. This provides a reference point for assessing whether invoice auditing is delivering financial value." },
+      { type: "p", text: "Next, distinguish between different outcomes:" },
+      {
+        type: "list",
+        items: [
+          "**Recovered cash:** Money returned by carriers or 3PLs after a billing dispute.",
+          "**Credit notes:** Amounts credited against outstanding or future invoices.",
+          "**Avoided overcharges:** Incorrect charges identified and corrected before payment.",
+        ],
+      },
+      { type: "p", text: "Not every flagged discrepancy translates into a saving. Each finding must be checked against contractual rates, invoices and supporting shipment records before its financial impact is recognised." },
+      { type: "p", text: "Agree on how findings will be validated, tracked and reported. Finance and operations should use the same measurement criteria throughout the pilot to avoid overstating savings or counting the same benefit twice." },
+      { type: "figure", src: faPilot("how-savings-count"), alt: "3D illustration of three trays: coin stacks for recovered cash, credit-note slips for credit notes, and an invoice with a check badge for avoided overcharges. Behind them, a grey tray holds slips that are not counted yet: data gaps and unsupported charges. Finance and operations validate each benefit with one set of rules and count it once.", width: 2400, height: 1350 },
+
+      { type: "h2", text: "Week-one checklist for getting a freight audit AI pilot started" },
+      { type: "p", text: "Before launching a freight audit **AI pilot**, align business, IT, security and finance teams on the following requirements:" },
+      { type: "figure", src: faPilot("week-one-foundations"), alt: "3D illustration: three purple foundation blocks hold up a platform with a delivery truck and a green start flag. In front of them sit a stack of invoices for data (invoices, rate cards and shipments), a padlock for security (read-only access and IT review) and coin stacks for finance (baselines and how savings count).", width: 2400, height: 1350 },
+      {
+        type: "list",
+        items: [
+          "**Define the use case:** Specify what the AI pilot should identify, such as incorrect rates, duplicate charges or unsupported fees.",
+          "**Identify the required data:** Gather historical carrier and 3PL invoices, current rate cards and shipment records.",
+          "**Check data availability:** Confirm available formats and identify missing records or supporting evidence.",
+          "**Agree on data access:** Establish read-only permissions, data handling arrangements and access restrictions.",
+          "**Complete a security review:** Arrange an initial review with IT and security teams to address access and data protection requirements.",
+          "**Share security documentation:** Provide applicable certifications and supporting evidence.",
+          "**Establish financial baselines:** Agree on how recovered cash, credit notes and avoided overcharges will be measured and reported.",
+        ],
+      },
+
+      { type: "h2", text: "Move from pilot requirements to business outcomes with Agentra" },
+      { type: "p", text: "Getting a logistics **AI pilot** started requires more than making data available. Businesses need supply-chain expertise, technical integration, appropriate security controls and a clear way to measure results. Agentra brings these requirements together through its Forward Deployed Engineering (FDE) approach." },
+      { type: "h3", text: "Turn supply-chain expertise into actionable AI use cases" },
+      { type: "p", text: "Agentra's FDE team brings specialised supply-chain knowledge to understand operational challenges, map business decisions and translate them into clearly defined AI use cases." },
+      { type: "h3", text: "Build on a modular architecture" },
+      { type: "p", text: "Agentra's modular architecture allows businesses to implement the AI capabilities relevant to their selected use case while working with their existing enterprise systems. This supports a phased approach to adoption." },
+      { type: "h3", text: "Integrate systems with security controls" },
+      { type: "p", text: "Agentra connects with existing enterprise systems and configures integrations, permissions and approval workflows according to the agreed implementation scope. Agentra also holds ISO 27001 certification for information security management, providing an additional credential for customers evaluating its security practices." },
+      { type: "p", text: "**You stay in command of your supply chain.**" },
+      { type: "h3", text: "Move from pilot validation to production deployment" },
+      { type: "p", text: "Agentra's FDE team works with customers to test configured workflows against agreed pilot objectives, identify implementation gaps and assess results before production deployment." },
+      { type: "p", text: "Agentra targets a proof of value in 4\u20136 weeks and live deployment in 8\u201312 weeks, subject to data readiness, integration scope and customer approvals." },
+      { type: "cta", text: "**[Ready to explore a freight audit AI pilot?](/contact)** Talk to Agentra about your logistics billing challenges and how an AI-led approach can help identify discrepancies and improve invoice validation." },
+    ],
+  },
   {
     slug: "freight-audit-three-way-match",
     solutions: ["execution"],
