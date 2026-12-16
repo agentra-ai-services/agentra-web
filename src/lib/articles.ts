@@ -49,6 +49,7 @@ export type Article = {
   about?: string;
 };
 
+const whinv = (name: string) => `/blog/3pl-warehouse-invoice-auditing/${name}.jpg`;
 const roi = (name: string) => `/blog/measure-roi-agentic-ai-supply-chain/${name}.jpg`;
 const img = (name: string) => `/blog/tariffs-move-weekly/${name}.png`;
 const rights = (name: string) => `/blog/decision-rights-agentic-supply-chain/${name}.png`;
@@ -66,6 +67,116 @@ const medtech = (name: string) => `/blog/medtech-supply-chain-exceptions/${name}
 const launch = (name: string) => `/blog/instrument-launch-logistics/${name}.jpg`;
 
 export const articles: Article[] = [
+  {
+    slug: "3pl-warehouse-invoice-auditing",
+    solutions: ["execution"],
+    title: "Why Your 3PL Warehouse Invoices Don't Match Your WMS",
+    seoTitle: "3PL Warehouse Invoice Auditing: Match Charges to WMS Activity",
+    description:
+      "Learn how to audit 3PL warehouse invoices against WMS records, identify billing discrepancies, resolve disputes and prevent overpayments.",
+    dek: "Learn how to audit 3PL warehouse invoices against WMS records, identify billing discrepancies, resolve disputes and prevent overpayments.",
+    readMins: 5,
+    cover: {
+      src: whinv("cover"),
+      alt: "3D illustration of a warehouse with pallet racks. Glowing threads run from each line of a floating 3PL invoice to the pallet it bills; one red thread leads to an empty, glowing slot, a charge with no matching stock.",
+      width: 2400,
+      height: 1350,
+    },
+    body: [
+      { type: "p", text: "The planting season is over. Then comes the biggest warehouse invoice of the year." },
+      { type: "p", text: "An agricultural company receives a **3PL invoice** covering storage, picking, handling and seasonal surcharges. The WMS records what happened in the warehouse. But do those records match what the 3PL has billed?" },
+      { type: "p", text: "Even a small mismatch across thousands of cartons can inflate warehouse costs. The challenge is not just receiving the invoice. It is verifying every charge before approving payment." },
+
+      { type: "h2", text: "Four warehouse billing discrepancies that inflate your 3PL invoice" },
+      { type: "p", text: "Warehouse billing errors are not always obvious. They often hide in storage calculations, handling fees and contractual charges." },
+      {
+        type: "list",
+        items: [
+          "**Incorrect storage calculations:** The 3PL bills for more storage days than inventory records show or calculates charges using the wrong unit, such as cartons instead of pallets.",
+          "**Duplicate handling charges:** Receiving or handling activities are billed twice, even though the warehouse performed them only once.",
+          "**Peak surcharges beyond agreed dates:** Seasonal fees continue after the contracted peak period ends.",
+          "**Charges outside agreed rates:** The invoice includes additional fees or higher rates that aren't authorised under the agreed rate card.",
+        ],
+      },
+
+      { type: "h2", text: "How to match every 3PL invoice line against actual WMS activity" },
+      { type: "p", text: "A reliable freight audit process must go beyond checking invoice totals." },
+      { type: "p", text: "It needs to validate individual charges against warehouse activity and agreed rates." },
+      { type: "p", text: "Here is how the process works." },
+      { type: "h3", text: "Step 1: Bring invoice and warehouse records together" },
+      { type: "p", text: "Start by collecting the 3PL invoice, warehouse management system (WMS) records and applicable rate card." },
+      { type: "p", text: "These records provide three different pieces of information:" },
+      {
+        type: "list",
+        items: [
+          "**Invoice:** What the 3PL has charged.",
+          "**WMS:** What warehouse activities actually took place.",
+          "**Rate card:** What the business agreed to pay for those activities.",
+        ],
+      },
+      { type: "p", text: "For example, the invoice may show 500 pallet-days of storage. The WMS records can help establish how many pallets were actually stored and for how long." },
+      { type: "h3", text: "Step 2: Match each charge to the corresponding activity" },
+      { type: "p", text: "Compare invoice line items with relevant WMS transactions." },
+      { type: "p", text: "Check whether the billed activity occurred, whether the quantity is correct and whether the billing unit matches the contract." },
+      { type: "p", text: "For example, if the invoice includes 500 pallet-days but the WMS records support only 450, the additional 50 pallet-days need investigation." },
+      { type: "p", text: "Similarly, a handling charge should correspond to a valid warehouse transaction rather than a duplicated entry." },
+      { type: "h3", text: "Step 3: Validate the applicable contractual rate" },
+      { type: "p", text: "Even when an activity is legitimate, its price may be incorrect." },
+      { type: "p", text: "Compare the billed rate against the applicable rate card, including seasonal surcharges, volume slabs and authorised additional fees." },
+      { type: "p", text: "For example, if the agreed storage rate is \u20b920 per pallet-day but the invoice uses \u20b923, the difference needs to be investigated." },
+      { type: "p", text: "The correct rate may depend on the contract period, service category or specific commercial agreement." },
+      { type: "h3", text: "Step 4: Calculate the financial discrepancy" },
+      { type: "p", text: "Once the activity, quantity and rate have been checked, calculate the difference between the expected charge and the invoiced amount." },
+      { type: "figure", src: whinv("invoice-vs-wms-match"), alt: "3D illustration of two pallet stacks: 500 pallet-days on the 3PL invoice at 23 rupees, with the top layer glowing red because it is not in the WMS, beside 450 pallet-days recorded in the WMS at the agreed 20 rupees. Expected 9,000 rupees against 11,500 invoiced, so 2,500 rupees is flagged for review.", width: 2400, height: 1350 },
+      { type: "p", text: "This helps distinguish genuine billing discrepancies from charges that are simply higher than usual." },
+      { type: "p", text: "Not every mismatch is an error. Some may reflect legitimate adjustments, additional services or missing operational records." },
+      { type: "p", text: "The objective is to establish which charges are supported and which require further review." },
+
+      { type: "h2", text: "Resolve billing disputes with human-reviewed exceptions and line-level evidence" },
+      { type: "p", text: "Identifying a billing discrepancy is only the first step. Each flagged charge needs verification before a claim is raised." },
+      {
+        type: "list",
+        items: [
+          "**Route discrepancies for review:** Send mismatched invoice lines to the relevant warehouse or finance team.",
+          "**Verify supporting records:** Check WMS transactions, billing periods and contractual terms to establish whether the charge is incorrect.",
+          "**Obtain approval:** Let authorised employees review the evidence and approve claims before challenging the 3PL.",
+          "**Share line-level evidence:** Send the provider the disputed invoice line, recorded warehouse activity and applicable rate to support corrections.",
+        ],
+      },
+      { type: "p", text: "**Example:** If the 3PL bills for 12 storage days but WMS records show 10, the finance team verifies the dates and agreed storage rate. Once approved, it raises a claim with supporting evidence for the two disputed days." },
+      { type: "figure", src: whinv("dispute-evidence-review"), alt: "Laptop on a desk showing a Warehouse Billing Agent screen: 12 storage days billed against 10 recorded in the WMS, with the invoice line, WMS dates and rate card as evidence, a review trail and a 1,600 rupee claim waiting for finance approval.", width: 2400, height: 1350 },
+
+      { type: "h2", text: "Build the financial case for 3PL invoice auditing" },
+      {
+        type: "list",
+        items: [
+          "**Quantify billing discrepancies:** Calculate the value of duplicate charges, incorrect rates, excess fees and other discrepancies against agreed contracts and operational records.",
+          "**Monitor claim performance:** Track the value and number of claims raised, accepted, rejected and pending with 3PLs.",
+          "**Measure realised savings:** Record actual amounts recovered from 3PLs and overpayments prevented before payment.",
+          "**Establish the financial business case:** Compare verified recoveries and avoided costs against audit expenses to demonstrate net savings and ROI.",
+        ],
+      },
+
+      { type: "h2", text: "How Agentra helps make warehouse billing accountable" },
+      { type: "p", text: "Agentra helps businesses connect 3PL invoices with warehouse activity and contractual terms." },
+      { type: "p", text: "Rather than relying entirely on manual invoice checks, its agentic AI capabilities can support the matching and exception-management process." },
+      { type: "p", text: "Agentra helps teams:" },
+      {
+        type: "list",
+        items: [
+          "**Match invoice line items:** Compare billed quantities, activities and rates against WMS records and contractual terms.",
+          "**Identify discrepancies:** Flag potential duplicate charges, incorrect quantities, rate mismatches and unsupported fees.",
+          "**Route exceptions for review:** Bring questionable charges to the attention of the relevant warehouse and finance teams.",
+          "**Support dispute resolution:** Provide line-level evidence to help teams verify discrepancies and prepare claims against 3PLs.",
+        ],
+      },
+      { type: "p", text: "Human reviewers retain control over disputed charges and claim approvals." },
+      { type: "p", text: "The result is a more structured approach to warehouse invoice auditing, with better visibility into what was charged, what actually happened and what the business should pay." },
+
+      { type: "h2", text: "Make every warehouse charge accountable to actual activity" },
+      { type: "cta", text: "**[Book a 30-minute walkthrough to see how Agentra helps match 3PL warehouse invoices against WMS activity, identify billing discrepancies and bring greater financial accountability to warehouse operations.](/contact)**" },
+    ],
+  },
   {
     slug: "measure-roi-agentic-ai-supply-chain",
     solutions: ["orchestration"],
