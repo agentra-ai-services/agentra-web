@@ -449,6 +449,52 @@ export const solutionDetail: Record<
 // Write-ups are Marketing's; questions are from the video's own captions.
 export const podcasts = [
   {
+    slug: "vishal-lakhanpal-part-5",
+    episode: "Part 5",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The fifth part of our Introducing Agentra series, Transport Planning and Optimisation. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to talk about transport planning that still runs on emails, spreadsheets and booking forms, and what agentic AI can take on without the business replacing the systems it already uses.",
+      "Drawing on a global operation handling more than 3,000 purchase orders a month, he walks through a single operating layer from shipment readiness to delivery: reading packing lists, scoring forwarders, running spot bids, bringing partner templates into one record and flagging at-risk shipments early.",
+    ],
+    tagline: "Transport decisions become consistent and traceable.",
+    duration: "4 min",
+    video: "/podcasts/vishal-lakhanpal-part-5.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-5-poster.jpg",
+    questions: [
+      "What could agentic AI change without forcing the business to replace everything?",
+      "What problem does that create as the business grows?",
+      "What would a more intelligent flow look like?",
+      "Would it simply select the cheapest carrier?",
+      "What happens to all the different forwarder templates?",
+      "What happens after the booking is dispatched?",
+      "Does this require replacing the ERP, or forcing every logistics partner onto one system?",
+      "What changes for the business?",
+    ],
+  },
+  {
+    slug: "vishal-lakhanpal-part-4",
+    episode: "Part 4",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The fourth part of our Introducing Agentra series, Sustainability and Transport Emissions. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to explain how agentic AI turns emissions data from an annual reporting exercise into something planning and logistics teams can use every day.",
+      "He covers what shipment-level emissions reveal about where the biggest opportunities sit, why simply cutting air freight misses the root cause, how to weigh carbon, cost, service and risk together, and how to turn the analysis into a practical decarbonization roadmap.",
+    ],
+    tagline: "A carbon target becomes a series of measurable supply chain decisions.",
+    duration: "3 min",
+    video: "/podcasts/vishal-lakhanpal-part-4.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-4-poster.jpg",
+    questions: [
+      "How can agentic AI make emissions data useful in everyday planning and logistics decisions?",
+      "What can that level of detail reveal?",
+      "Why is \"stop using air\" too simplistic?",
+      "What makes that analysis actionable?",
+      "Is sustainability separate from operational performance?",
+      "Does the baseline keep changing?",
+      "How does the enterprise move from analysis to a real roadmap?",
+      "What is the larger value of this approach?",
+    ],
+  },
+  {
     slug: "vishal-lakhanpal-part-3",
     episode: "Part 3",
     title: "Introducing Agentra: Vishal Lakhanpal",
