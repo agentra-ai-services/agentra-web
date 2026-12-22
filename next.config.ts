@@ -16,6 +16,14 @@ const nextConfig: NextConfig = {
       { source: "/resources/customer-stories", destination: "/customers", permanent: true },
     ];
   },
+  // Unlisted pages: reachable only by link. Not in the sitemap, the nav or
+  // robots.txt on purpose; each page carries its own noindex tag.
+  async rewrites() {
+    return [
+      // Field notes on agentic AI, No. 1 (Dec 2026), sent to selected customers.
+      { source: "/n/walk-7k2f", destination: "/n/walk-7k2f.html" },
+    ];
+  },
 };
 
 export default nextConfig;
