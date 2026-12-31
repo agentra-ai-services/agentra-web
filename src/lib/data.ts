@@ -494,6 +494,27 @@ export const podcasts = [
     ],
   },
   {
+    slug: "vishal-lakhanpal-part-6",
+    episode: "Part 6",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The sixth part of our Introducing Agentra series, Order Intake for Engineer-to-Order Manufacturing. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to explain why every order line is a configuration, and why reading a purchase order correctly is not the same as understanding it.",
+      "He walks through a six-stage flow that takes orders from emails, scans, PDFs and spreadsheets to a validated draft, what happens when the system is uncertain, how corrections become feedback the agents learn from, and why nothing is written into SAP without a person approving it.",
+    ],
+    tagline: "Configuration, not characters.",
+    duration: "4 min",
+    video: "/podcasts/vishal-lakhanpal-part-6.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-6-poster.jpg",
+    questions: [
+      "Where can agentic AI make the process more reliable?",
+      "Would conventional OCR not solve most of that?",
+      "What would intelligent order intake need to do differently?",
+      "What happens when the system is uncertain?",
+      "Does every correction disappear after the order is approved?",
+      "Why does this matter beyond the order entry team?",
+    ],
+  },
+  {
     slug: "vishal-lakhanpal-part-5",
     episode: "Part 5",
     title: "Introducing Agentra: Vishal Lakhanpal",
