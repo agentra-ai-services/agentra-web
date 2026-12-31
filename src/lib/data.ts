@@ -449,6 +449,51 @@ export const solutionDetail: Record<
 // Write-ups are Marketing's; questions are from the video's own captions.
 export const podcasts = [
   {
+    slug: "vishal-lakhanpal-part-8",
+    episode: "Part 8",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The eighth part of our Introducing Agentra series, Sales and Operations Execution. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to explain why a single mitigation decision can still take three or four days, and how agentic AI shortens that cycle.",
+      "He walks through how specialized agents check demand, inventory, capacity and transport in one coordinated workflow, what the planner sees in the final decision package, and how the organization keeps control through its own thresholds and approval rules.",
+    ],
+    tagline: "Act early enough that disruption never becomes the business outcome.",
+    duration: "4 min",
+    video: "/podcasts/vishal-lakhanpal-part-8.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-8-poster.jpg",
+    questions: [
+      "Why can a single mitigation still take days?",
+      "Why is one mitigation decision so difficult?",
+      "What would a faster decision process look like?",
+      "Is this useful only during major crises?",
+      "What does the planner actually see?",
+      "Can a process like this reduce days to minutes without removing controls?",
+      "What is strategically different for the enterprise?",
+    ],
+  },
+  {
+    slug: "vishal-lakhanpal-part-7",
+    episode: "Part 7",
+    title: "Introducing Agentra: Vishal Lakhanpal",
+    writeUp: [
+      "The seventh part of our Introducing Agentra series, Visibility That Drives Action. Vishal Lakhanpal, Director, MEA, joins host Inderpreet to talk about why knowing where a shipment is does not tell you whether a customer order is at risk, who owns the exception or what to do next.",
+      "He explains how tracking signals connect to the orders, loads and containers behind them, what the person responsible for an exception receives, where human approval stays in place, and how recurring problems lead to better routing rules and clearer carrier and supplier accountability.",
+    ],
+    tagline: "The real value lies in closing the gap between seeing the event and acting on it.",
+    duration: "4 min",
+    video: "/podcasts/vishal-lakhanpal-part-7.mp4",
+    poster: "/podcasts/vishal-lakhanpal-part-7-poster.jpg",
+    questions: [
+      "What can agentic AI add when the shipment begins to threaten a customer commitment?",
+      "Why is that context so difficult to assemble?",
+      "How do you turn that fragmented visibility into something operational?",
+      "What does the person responsible for the exception receive?",
+      "Does the system make every response automatically?",
+      "Can that change a supply chain beyond solving today's delay?",
+      "What business outcomes improve when visibility works this way?",
+      "So how should an enterprise judge a visibility investment?",
+    ],
+  },
+  {
     slug: "vishal-lakhanpal-part-5",
     episode: "Part 5",
     title: "Introducing Agentra: Vishal Lakhanpal",
